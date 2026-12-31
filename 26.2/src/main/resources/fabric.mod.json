@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "fakefps",
+  "version": "${version}",
+  "name": "FakeFPS",
+  "description": "Shows a random fake high FPS. Just for flex. F3 still shows your real FPS.",
+  "license": "All-Rights-Reserved",
+  "icon": "assets/fakefps/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fakefps.FakeFpsClient"
+    ],
+    "modmenu": [
+      "com.fakefps.FakeFpsModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  },
+  "breaks": {
+    "fpsdisplay": "*"
+  },
+  "authors": [
+    "Ifyouneedme_",
+    "Vedkoch"
+  ]
+}
